@@ -1,0 +1,12 @@
+{
+  "name": "reference-patched",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "viem": "2.58.14",
+    "@tevm/common": "1.0.0-rc.151",
+    "@tevm/logger": "1.0.0-rc.151",
+    "@tevm/errors": "1.0.0-rc.151",
+    "@tevm/utils": "1.0.0-rc.151"
+  }
+}

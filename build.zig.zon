@@ -1,0 +1,13 @@
+.{
+    .name = .tevm_common,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0x5b561830d05318e6,
+    .dependencies = .{
+        .chains = .{
+            .url = "https://github.com/evmts/chains/archive/001e71ebdf4d336ff1333d66da0e503fcef22f25.tar.gz",
+            .hash = "chains-0.0.0-yaSdsKzjrgCA7BIkgxD2HA_qivfWbxImtQX9gdSCwPnh",
+        },
+    },
+    .paths = .{ "build.zig", "build.zig.zon", "src", "examples", "tests", "README.md", "CHANGELOG.md", "LICENSE" },
+}
